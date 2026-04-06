@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Guia de CSS e Flexbox</title>
+
+  <style>
+    /* RESET BÁSICO */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f4f6f8;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    section {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #4CAF50;
+      margin-bottom: 10px;
+    }
+
+    code {
+      background: #eee;
+      padding: 5px;
+      display: block;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+
+    .dica {
+      background: #e3f2fd;
+      padding: 10px;
+      border-left: 5px solid #2196F3;
+      margin: 10px 0;
+    }
+
+    /* FLEXBOX EXEMPLOS */
+
+    .flex-container {
+      display: flex; /* ativa o flexbox */
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .box {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      flex: 1;
+    }
+
+    .center {
+      display: flex;
+      justify-content: center; /* centraliza horizontal */
+      align-items: center; /* centraliza vertical */
+      height: 150px;
+      background: #ddd;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: space-around;
+      background: #333;
+      padding: 10px;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .galeria div {
+      flex: 1 1 100px;
+      background: #ccc;
+      padding: 40px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Guia Completo de CSS e Flexbox</h1>
+  <p>Aprenda do zero de forma simples </p>
+</header>
+
+<section>
+  <h2>1. O que é CSS?</h2>
+  <p>O CSS é usado para formatar páginas HTML.</p>
+
+  <code>
+p {
+  color: blue;
+}
+  </code>
+
+  <p><strong>Explicação:</strong></p>
+  <ul>
+    <li><b>p</b> → seleciona a tag</li>
+    <li><b>color</b> → muda a cor do texto</li>
+  </ul>
+
+  <div class="Obs"><strong>Obs: HTML é estrutura, CSS é aparência.</strong></div>
+</section>
+
+<section>
+  <h2>2. Conceitos básicos</h2>
+
+  <h3>Seletores</h3>
+  <code>
+/* classe */
+.caixa { color: red; }
+
+/* id */
+#titulo { font-size: 20px; }
+
+/* tag */
+p { color: blue; }
+  </code>
+
+  <h3>Box Model</h3>
+  <code>
+div {
+  margin: 10px;
+  padding: 20px;
+  border: 2px solid black;
+}
+  </code>
+
+  <p><b>margin</b> = espaço externo</p>
+  <p><b>padding</b> = espaço interno</p>
+
+</section>
+
+<section>
+  <h2>3. Flexbox</h2>
+
+  <p>Flexbox é um sistema para organizar elementos em linha ou coluna.</p>
+
+  <code>
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+  </code>
+
+  <p><b>display: flex</b> → ativa o flexbox</p>
+  <p><b>justify-content</b> → alinhamento horizontal</p>
+  <p><b>align-items</b> → alinhamento vertical</p>
+
+</section>
+
+<section>
+  <h2>4. Boas práticas</h2>
+
+  <ul>
+    <li>Use nomes claros nas classes</li>
+    <li>Evite repetir código</li>
+    <li>Organize o CSS</li>
+  </ul>
+
+</section>
+
+<section>
+  <h2>Conclusão</h2>
+  <p>Agora você já sabe o básico de CSS e Flexbox!</p>
+</section>
+
+</body>
+</html>
